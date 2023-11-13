@@ -5,7 +5,7 @@
 | Content Cell  | Content Cell  |
 
 # Tarefas
-| Tarefa  | Status |
-| ------------- | ------------- |
-| Protótipo das telas: X, Y, Z  | Andamento |
-| Desenvolvimento da tela X  | Concluída  |
+| Id | Tarefa  | Status |
+| ------------- | ------------- |------------- |
+|001 |Protótipo das telas: X, Y, Z  | Andamento |
+|002|Desenvolvimento da tela X  | Concluída  |
